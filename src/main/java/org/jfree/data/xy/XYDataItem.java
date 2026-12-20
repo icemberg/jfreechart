@@ -159,18 +159,8 @@ public class XYDataItem implements Cloneable, Comparable<XYDataItem>, Serializab
      */
     @Override
     public int compareTo(XYDataItem other) {
-        int result;
-        double compare = this.x.doubleValue() - other.getX().doubleValue();
-        if (compare > 0.0) {
-            result = 1;
-        } else {
-            if (compare < 0.0) {
-                result = -1;
-            } else {
-                result = 0;
-            }
-        }
-        return result;
+        return Double.compare(this.x.doubleValue(),
+                other.getX().doubleValue());
     }
 
     /**
