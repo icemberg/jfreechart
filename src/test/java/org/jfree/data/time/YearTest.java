@@ -353,7 +353,7 @@ public class YearTest {
     public void testGetFirstMillisecondWithCalendar() {
         Year y = new Year(2001);
         GregorianCalendar calendar = new GregorianCalendar(Locale.GERMANY);
-        calendar.setTimeZone(TimeZone.getTimeZone("Europe/Frankfurt"));
+        calendar.setTimeZone(TimeZone.getTimeZone("GMT"));
         assertEquals(978307200000L, y.getFirstMillisecond(calendar));
 
         // try null calendar
