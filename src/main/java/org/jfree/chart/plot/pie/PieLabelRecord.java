@@ -215,12 +215,7 @@ public class PieLabelRecord implements Comparable, Serializable {
         int result = 0;
         if (obj instanceof PieLabelRecord) {
             PieLabelRecord plr = (PieLabelRecord) obj;
-            if (this.baseY < plr.baseY) {
-                result = -1;
-            }
-            else if (this.baseY > plr.baseY) {
-                result = 1;
-            }
+            result = Double.compare(this.baseY, plr.baseY);
         }
         return result;
     }
