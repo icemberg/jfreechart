@@ -207,7 +207,7 @@ public class SimpleHistogramBin implements Comparable,
             return 0;
         }
         SimpleHistogramBin bin = (SimpleHistogramBin) obj;
-        if (this.lowerBound < bin.lowerBound) {
+        if (Double.compare(this.lowerBound, bin.lowerBound) < 0) {
             return -1;
         }
         if (this.lowerBound > bin.lowerBound) {
