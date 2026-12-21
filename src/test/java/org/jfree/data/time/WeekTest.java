@@ -531,7 +531,7 @@ public class WeekTest {
         assertEquals(34, w.getWeek());
 
         Locale.setDefault(Locale.US);
-        TimeZone.setDefault(TimeZone.getTimeZone("US/Detroit"));
+        TimeZone.setDefault(TimeZone.getTimeZone("America/Detroit"));
         cal = (GregorianCalendar) Calendar.getInstance(TimeZone.getDefault());
         // first day of week is Sunday
         assertEquals(Calendar.SUNDAY, cal.getFirstDayOfWeek());
