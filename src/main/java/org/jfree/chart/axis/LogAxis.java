@@ -1032,7 +1032,6 @@ public class LogAxis extends ValueAxis {
         if (this.numberFormatOverride != null) {
             result = 37 * result + this.numberFormatOverride.hashCode();
         }
-        result = 37 * result + this.tickUnit.hashCode();
         return result;
     }
 
