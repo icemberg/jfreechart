@@ -387,7 +387,7 @@ public class HourTest {
     public void testGetLastMillisecondWithCalendar() {
         Hour h = new Hour(21, 21, 4, 2001);
         GregorianCalendar calendar = new GregorianCalendar(Locale.GERMANY);
-        calendar.setTimeZone(TimeZone.getTimeZone("Europe/Frankfurt"));
+        calendar.setTimeZone(TimeZone.getTimeZone("GMT"));
         assertEquals(987890399999L, h.getLastMillisecond(calendar));
 
         // try null calendar
