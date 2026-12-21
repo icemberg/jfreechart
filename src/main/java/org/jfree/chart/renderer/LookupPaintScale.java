@@ -93,7 +93,7 @@ public class LookupPaintScale
             PaintItem that = (PaintItem) obj;
             double d1 = this.value;
             double d2 = that.value;
-            if (d1 > d2) {
+            if (Double.compare(d1, d2) > 0) {
                 return 1;
             }
             if (d1 < d2) {
