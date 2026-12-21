@@ -327,7 +327,7 @@ public class WeekTest {
     public void testGetFirstMillisecondWithCalendar() {
         Week w = new Week(1, 2001);
         GregorianCalendar calendar = new GregorianCalendar(Locale.GERMANY);
-        calendar.setTimeZone(TimeZone.getTimeZone("Europe/Frankfurt"));
+        calendar.setTimeZone(TimeZone.getTimeZone("GMT"));
         assertEquals(978307200000L, w.getFirstMillisecond(calendar));
 
         // try null calendar
