@@ -150,7 +150,8 @@ public class Outlier implements Comparable {
         if (p1.equals(p2)) {
             return 0;
         }
-        else if ((p1.getX() < p2.getX()) || (p1.getY() < p2.getY())) {
+        else if ((Double.compare(p1.getX(), p2.getX()) < 0)
+                || (Double.compare(p1.getY(), p2.getY()) < 0)) {
             return -1;
         }
         else {
