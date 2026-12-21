@@ -438,7 +438,7 @@ public class QuarterTest {
     public void testGetFirstMillisecondWithCalendar() {
         Quarter q = new Quarter(1, 2001);
         GregorianCalendar calendar = new GregorianCalendar(Locale.GERMANY);
-        calendar.setTimeZone(TimeZone.getTimeZone("Europe/Frankfurt"));
+        calendar.setTimeZone(TimeZone.getTimeZone("GMT"));
         assertEquals(978307200000L, q.getFirstMillisecond(calendar));
 
         // try null calendar
