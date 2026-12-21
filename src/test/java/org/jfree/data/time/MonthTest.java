@@ -472,8 +472,8 @@ public class MonthTest {
     public void testGetLastMillisecondWithCalendar() {
         Month m = new Month(3, 2001);
         GregorianCalendar calendar = new GregorianCalendar(Locale.GERMANY);
-        calendar.setTimeZone(TimeZone.getTimeZone("Europe/Frankfurt"));
-        assertEquals(986083199999L, m.getLastMillisecond(calendar));
+        calendar.setTimeZone(TimeZone.getTimeZone("Europe/Berlin"));
+        assertEquals(986075999999L, m.getLastMillisecond(calendar));
 
         // try null calendar
         boolean pass = false;
