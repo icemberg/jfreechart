@@ -141,15 +141,7 @@ public class KeyedValueComparator implements Comparator<KeyedValue>, Serializabl
                 }
             }
             else if (this.order.equals(SortOrder.DESCENDING)) {
-                if (d1 > d2) {
-                    result = -1;
-                }
-                else if (d1 < d2) {
-                    result = 1;
-                }
-                else {
-                    result = 0;
-                }
+                result = Double.compare(d2, d1);
             }
             else {
                 throw new IllegalArgumentException("Unrecognised sort order.");
