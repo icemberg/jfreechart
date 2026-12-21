@@ -341,7 +341,7 @@ public class SecondTest {
     public void testGetLastMillisecondWithCalendar() {
         Second s = new Second(50, 45, 21, 21, 4, 2001);
         GregorianCalendar calendar = new GregorianCalendar(Locale.GERMANY);
-        calendar.setTimeZone(TimeZone.getTimeZone("Europe/Frankfurt"));
+        calendar.setTimeZone(TimeZone.getTimeZone("GMT"));
         assertEquals(987889550999L, s.getLastMillisecond(calendar));
 
         // try null calendar
