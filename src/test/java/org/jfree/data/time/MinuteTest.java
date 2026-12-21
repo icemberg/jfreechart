@@ -338,8 +338,8 @@ public class MinuteTest {
     public void testGetLastMillisecondWithCalendar() {
         Minute m = new Minute(45, 21, 21, 4, 2001);
         GregorianCalendar calendar = new GregorianCalendar(Locale.GERMANY);
-        calendar.setTimeZone(TimeZone.getTimeZone("Europe/Frankfurt"));
-        assertEquals(987889559999L, m.getLastMillisecond(calendar));
+        calendar.setTimeZone(TimeZone.getTimeZone("Europe/Berlin"));
+        assertEquals(987882359999L, m.getLastMillisecond(calendar));
 
         // try null calendar
         boolean pass = false;
