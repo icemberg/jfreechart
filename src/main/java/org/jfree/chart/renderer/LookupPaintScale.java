@@ -96,7 +96,7 @@ public class LookupPaintScale
             if (d1 > d2) {
                 return 1;
             }
-            if (d1 < d2) {
+            if (Double.compare(d1, d2) < 0) {
                 return -1;
             }
             return 0;
