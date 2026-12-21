@@ -284,8 +284,8 @@ public class SecondTest {
     public void testGetFirstMillisecondWithCalendar() {
         Second s = new Second(55, 40, 2, 15, 4, 2000);
         GregorianCalendar calendar = new GregorianCalendar(Locale.GERMANY);
-        calendar.setTimeZone(TimeZone.getTimeZone("Europe/Frankfurt"));
-        assertEquals(955766455000L, s.getFirstMillisecond(calendar));
+        calendar.setTimeZone(TimeZone.getTimeZone("Europe/Berlin"));
+        assertEquals(955759255000L, s.getFirstMillisecond(calendar));
 
         // try null calendar
         boolean pass = false;
