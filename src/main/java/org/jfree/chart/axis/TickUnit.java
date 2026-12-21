@@ -128,15 +128,7 @@ public abstract class TickUnit implements Comparable, Serializable {
 
         if (object instanceof TickUnit) {
             TickUnit other = (TickUnit) object;
-            if (this.size > other.getSize()) {
-                return 1;
-            }
-            else if (this.size < other.getSize()) {
-                return -1;
-            }
-            else {
-                return 0;
-            }
+            return Double.compare(this.size, other.getSize());
         }
         else {
             return -1;
