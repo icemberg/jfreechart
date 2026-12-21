@@ -415,7 +415,7 @@ public class MonthTest {
     public void testGetFirstMillisecondWithCalendar() {
         Month m = new Month(1, 2001);
         GregorianCalendar calendar = new GregorianCalendar(Locale.GERMANY);
-        calendar.setTimeZone(TimeZone.getTimeZone("Europe/Frankfurt"));
+        calendar.setTimeZone(TimeZone.getTimeZone("GMT"));
         assertEquals(978307200000L, m.getFirstMillisecond(calendar));
 
         // try null calendar
