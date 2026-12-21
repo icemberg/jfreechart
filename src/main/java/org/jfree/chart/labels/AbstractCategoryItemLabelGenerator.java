@@ -286,10 +286,8 @@ public abstract class AbstractCategoryItemLabelGenerator<R extends Comparable<R>
     public int hashCode() {
         int result = 127;
         result = HashUtils.hashCode(result, this.labelFormat);
-        result = HashUtils.hashCode(result, this.nullValueString);
         result = HashUtils.hashCode(result, this.dateFormat);
         result = HashUtils.hashCode(result, this.numberFormat);
-        result = HashUtils.hashCode(result, this.percentFormat);
         return result;
     }
 
