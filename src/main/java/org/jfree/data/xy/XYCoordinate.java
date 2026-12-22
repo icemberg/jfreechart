@@ -149,19 +149,13 @@ public class XYCoordinate implements Comparable, Serializable {
             throw new IllegalArgumentException("Incomparable object.");
         }
         XYCoordinate that = (XYCoordinate) obj;
-        if (this.x > that.x) {
-            return 1;
+        int result = Double.compare(this.x, that.x);
+        if (result != 0) {
+            return result > 0 ? 1 : -1;
         }
-        else if (this.x < that.x) {
-            return -1;
-        }
-        else {
-            if (this.y > that.y) {
-                return 1;
-            }
-            else if (this.y < that.y) {
-                return -1;
-            }
+        result = Double.compare(this.y, that.y);
+        if (result != 0) {
+            return result > 0 ? 1 : -1;
         }
         return 0;
     }
