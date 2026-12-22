@@ -374,7 +374,7 @@ public class Minute extends RegularTimePeriod implements Serializable {
      *
      * @param obj  the object to compare ({@code null} permitted).
      *
-     * @return {@code true} if the minute and hour value of this and the
+     * @return {@code true} if the minute, hour and day value of this and the
      *      object are the same.
      */
     @Override
@@ -390,6 +390,9 @@ public class Minute extends RegularTimePeriod implements Serializable {
             return false;
         }
         if (this.hour != that.hour) {
+            return false;
+        }
+        if (!this.day.equals(that.day)) {
             return false;
         }
         return true;
