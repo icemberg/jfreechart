@@ -217,7 +217,7 @@ public class SimpleHistogramBin implements Comparable,
         if (this.upperBound < bin.upperBound) {
             return -1;
         }
-        if (this.upperBound > bin.upperBound) {
+        if (Double.compare(this.upperBound, bin.upperBound) > 0) {
             return 1;
         }
         return 0;
