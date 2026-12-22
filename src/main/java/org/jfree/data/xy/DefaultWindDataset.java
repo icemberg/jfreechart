@@ -379,7 +379,7 @@ class WindDataItem implements Comparable, Serializable {
     public int compareTo(Object object) {
         if (object instanceof WindDataItem) {
             WindDataItem item = (WindDataItem) object;
-            if (this.x.doubleValue() > item.x.doubleValue()) {
+            if (Double.compare(this.x.doubleValue(), item.x.doubleValue()) > 0) {
                 return 1;
             }
             else if (this.x.equals(item.x)) {
