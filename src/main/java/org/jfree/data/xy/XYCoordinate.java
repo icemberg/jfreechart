@@ -152,7 +152,7 @@ public class XYCoordinate implements Comparable, Serializable {
         if (this.x > that.x) {
             return 1;
         }
-        else if (this.x < that.x) {
+        else if (Double.compare(this.x, that.x) < 0) {
             return -1;
         }
         else {
